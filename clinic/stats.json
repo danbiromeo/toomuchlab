@@ -4,10 +4,10 @@
  "total": 751,
  "questions": 242,
  "지역회차": {
-  "남성": 203,
-  "내방": 164,
   "이수": 179,
+  "내방": 164,
   "사당": 195,
+  "남성": 203,
   "동작": 3,
   "기타": 7
  },
@@ -198343,17 +198343,17 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://www.sungmotop.com/",
        "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -199255,15 +199255,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -199279,15 +199279,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -199326,15 +199326,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200084,13 +200084,6 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 3
-      },
-      {
        "url": "https://kakao-health.com/bbs/page.php?hid=C02",
        "제목": "성모탑정형외과 (사당)",
        "매체": "자사홈페이지",
@@ -200098,15 +200091,22 @@
        "n": 3
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%A8%EC%84%B1%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tab=",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 3
+      },
+      {
+       "url": "https://www.modoodoc.com/hospital/72319/%EC%84%B1%EB%AA%A8%ED%83%91%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "성모탑정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospital/72319/%EC%84%B1%EB%AA%A8%ED%83%91%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "성모탑정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%A8%EC%84%B1%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tab=",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -200135,15 +200135,15 @@
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EB%AC%B8%EC%9D%98/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 전문의 병원 - 정형외과 (2026)",
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EB%AC%B8%EC%9D%98/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 전문의 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200212,15 +200212,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EB%AC%B8%EC%9D%98/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 전문의 병원 - 정형외과 (2026)",
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EB%AC%B8%EC%9D%98/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 전문의 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200634,15 +200634,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200710,15 +200710,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200750,15 +200750,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
-       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
+       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
-       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
+       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200789,15 +200789,15 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
+       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
-       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200812,8 +200812,8 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
-       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
+       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200826,8 +200826,8 @@
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
-       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
+       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200842,15 +200842,15 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
+       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/surgery",
-       "제목": "동작구 사당동 외과 (2026) | 메디스펙",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -200944,15 +200944,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
+       "제목": "남성역 재활의학과 | 2개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
-       "제목": "남성역 재활의학과 | 2개 병원 비교 -  나만의닥터",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201442,15 +201442,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201472,15 +201472,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201509,15 +201509,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 | 4개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 | 4개 병원 비교 -  나만의닥터",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201546,15 +201546,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 | 4개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 | 4개 병원 비교 -  나만의닥터",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201584,6 +201584,13 @@
      },
      "페이지": [
       {
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
        "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
@@ -201593,13 +201600,6 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
        "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201614,6 +201614,13 @@
      },
      "페이지": [
       {
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
        "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
@@ -201623,13 +201630,6 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
        "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201767,15 +201767,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201835,15 +201835,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -201916,14 +201916,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -201946,14 +201946,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202000,15 +202000,15 @@
      },
      "페이지": [
       {
-       "url": "https://dangolpick.co.kr/station/%EB%82%B4%EB%B0%A9%EC%97%AD/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC?utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 리뷰 많은 TOP 5 · 26.9",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://dangolpick.co.kr/station/%EB%82%B4%EB%B0%A9%EC%97%AD/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC?utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 리뷰 많은 TOP 5 · 26.9",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -202040,14 +202040,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202063,14 +202063,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202086,14 +202086,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202204,15 +202204,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -202234,15 +202234,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -202272,7 +202272,7 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202286,7 +202286,7 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202302,7 +202302,7 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202316,7 +202316,7 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=07%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -202527,15 +202527,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99&sort=many_visited&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
+       "제목": "서울 동작구 사당동 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99&sort=many_visited&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
-       "제목": "서울 동작구 사당동 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -202589,6 +202589,13 @@
      },
      "페이지": [
       {
+       "url": "https://medinics.kr/hospitals/9007?utm_source=chatgpt.com",
+       "제목": "다나정형외과의원 후기·평점·진료시간·위치 - 서울 동작구 정형외과 | 메디닉스",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
        "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
        "매체": "플랫폼",
@@ -202598,13 +202605,6 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
        "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://medinics.kr/hospitals/9007?utm_source=chatgpt.com",
-       "제목": "다나정형외과의원 후기·평점·진료시간·위치 - 서울 동작구 정형외과 | 메디닉스",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -202619,15 +202619,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99&sort=many_visited&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
+       "제목": "서울 동작구 사당동 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99&sort=many_visited&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
-       "제목": "서울 동작구 사당동 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -202675,17 +202675,17 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://os-sd.net/",
        "제목": "사당정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -203094,15 +203094,15 @@
        "n": 2
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 전체 병원 - 정형외과 (2026)",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%A0%84%EB%AC%B8%EC%9D%98-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 전문의 병원 비교 | 정형외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%A0%84%EB%AC%B8%EC%9D%98-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 전문의 병원 비교 | 정형외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 전체 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203125,15 +203125,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 전체 병원 - 정형외과 (2026)",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%A0%84%EB%AC%B8%EC%9D%98-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 전문의 병원 비교 | 정형외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%A0%84%EB%AC%B8%EC%9D%98-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 전문의 병원 비교 | 정형외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 전체 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203238,17 +203238,17 @@
        "n": 1
       },
       {
-       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
-       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://os-sd.net/",
        "제목": "사당정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
+       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -203373,15 +203373,15 @@
        "n": 2
       },
       {
-       "url": "https://expathealthseoul.com/listing/--406",
-       "제목": "10+ LIST 사당역 정형외과 추천 리스트",
+       "url": "https://expathealthseoul.com/listing/62bf55d8131bc.html",
+       "제목": "사당정형외과의원 | Expat Health Seoul",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://expathealthseoul.com/listing/62bf55d8131bc.html",
-       "제목": "사당정형외과의원 | Expat Health Seoul",
+       "url": "https://expathealthseoul.com/listing/--406",
+       "제목": "10+ LIST 사당역 정형외과 추천 리스트",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203410,13 +203410,6 @@
        "n": 1
       },
       {
-       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
-       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://kakao-health.com/bbs/page.php?hid=C02",
        "제목": "성모탑정형외과 (사당)",
        "매체": "자사홈페이지",
@@ -203424,10 +203417,17 @@
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
+       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
+       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://sungmotop.com/index",
+       "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
+       "매체": "자사홈페이지",
+       "종류": "회사 사이트",
        "n": 1
       }
      ]
@@ -203440,13 +203440,6 @@
      },
      "페이지": [
       {
-       "url": "https://expathealthseoul.com/listing/--406",
-       "제목": "10+ LIST 사당역 정형외과 추천 리스트",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://expathealthseoul.com/listing/%EC%82%AC%EB%8B%B9-%EB%98%91%EB%B0%94%EB%A5%B8-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC.html",
        "제목": "사당 똑바른 정형외과 | Expat Health Seoul",
        "매체": "플랫폼",
@@ -203454,8 +203447,8 @@
        "n": 1
       },
       {
-       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
-       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
+       "url": "https://expathealthseoul.com/listing/--406",
+       "제목": "10+ LIST 사당역 정형외과 추천 리스트",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203463,6 +203456,13 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
+       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203634,15 +203634,15 @@
        "n": 1
       },
       {
-       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
-       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
+       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
+       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
-       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
+       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
+       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203729,15 +203729,15 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
+       "url": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EB%82%98%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-yurqbkrzswj9/?utm_source=chatgpt.com",
+       "제목": "다나정형외과의원 | 서울특별시 동작구 사당동 | 정형외과 | 당근 동네 업체",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EB%82%98%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-yurqbkrzswj9/?utm_source=chatgpt.com",
-       "제목": "다나정형외과의원 | 서울특별시 동작구 사당동 | 정형외과 | 당근 동네 업체",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -203907,15 +203907,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
-       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
+       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
-       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
+       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
+       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -203978,15 +203978,15 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
+       "url": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EB%82%98%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-yurqbkrzswj9/?utm_source=chatgpt.com",
+       "제목": "다나정형외과의원 | 서울특별시 동작구 사당동 | 정형외과 | 당근 동네 업체",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EB%82%98%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-yurqbkrzswj9/?utm_source=chatgpt.com",
-       "제목": "다나정형외과의원 | 서울특별시 동작구 사당동 | 정형외과 | 당근 동네 업체",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205340,15 +205340,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
+       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
-       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205658,15 +205658,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205681,15 +205681,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205843,15 +205843,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205866,15 +205866,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205896,15 +205896,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -205919,15 +205919,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C",
-       "제목": "이수역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%9D%B4%EC%88%98%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "이수역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -206277,17 +206277,17 @@
      },
      "페이지": [
       {
-       "url": "https://www.yonseibarun.com/s10/s10_3.php",
-       "제목": "연세바른병원",
-       "매체": "자사홈페이지",
-       "종류": "회사 사이트",
-       "n": 1
-      },
-      {
        "url": "https://sj.hospitalk.net/?page=402&search=",
        "제목": "산재지정병원 찾기 - 전국 지역별 병원·전화번호 | 402페이지",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://www.yonseibarun.com/s10/s10_3.php",
+       "제목": "연세바른병원",
+       "매체": "자사홈페이지",
+       "종류": "회사 사이트",
        "n": 1
       }
      ]
@@ -206769,15 +206769,15 @@
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
+       "url": "https://medifinder.kr/hospitals/22488?utm_source=chatgpt.com",
+       "제목": "연세바른병원 | MediFinder",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medifinder.kr/hospitals/22488?utm_source=chatgpt.com",
-       "제목": "연세바른병원 | MediFinder",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -207687,17 +207687,17 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99",
-       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://moretntn.com/",
        "제목": "고려더튼튼정형외과재활의학과의원",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99",
+       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -207968,14 +207968,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.yonseibarun.com/",
+       "url": "https://www.yonseibarun.com/s10/s10_5.php",
        "제목": "연세바른병원",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://www.yonseibarun.com/s10/s10_5.php",
+       "url": "https://www.yonseibarun.com/",
        "제목": "연세바른병원",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
@@ -209067,17 +209067,17 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://bbmt365.com/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C-%EC%9E%98%ED%95%98%EB%8A%94-%EA%B3%B3-best-5-%EC%B6%94%EC%B2%9C%EF%BD%9C%EC%96%B4%EA%B9%A8-%EB%AA%A9-%ED%97%88/?utm_source=chatgpt.com",
        "제목": "서울 동작구 도수치료 잘하는 곳 BEST 5 추천｜어깨, 목, 허리, 척추, 골반, 무릎, 다리｜일요일 진료 정형외과, 재활의학과, 통증의학과 총정리 - 정보창고",
        "매체": "블로그",
        "종류": "블로그",
+       "n": 1
+      },
+      {
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -209329,14 +209329,14 @@
      },
      "페이지": [
       {
-       "url": "https://kakao-health.com/bbs/page.php?hid=C05",
+       "url": "https://kakao-health.com/bbs/page.php?hid=C02",
        "제목": "성모탑정형외과 (사당)",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://kakao-health.com/bbs/page.php?hid=C02",
+       "url": "https://kakao-health.com/bbs/page.php?hid=C05",
        "제목": "성모탑정형외과 (사당)",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
@@ -209632,15 +209632,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://doctornow.co.kr/hospitals/2A6689",
+       "제목": "한마음마취통증의학과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://doctornow.co.kr/hospitals/2A6689",
-       "제목": "한마음마취통증의학과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
+       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -209679,15 +209679,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://medi-spec.com/h/seouljeonghyeongoegwauiwon-dongjak-19477",
+       "제목": "서울정형외과의원 · 서울 동작구 사당동 의원 | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/h/seouljeonghyeongoegwauiwon-dongjak-19477",
-       "제목": "서울정형외과의원 · 서울 동작구 사당동 의원 | 메디스펙",
+       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -209893,15 +209893,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%A8%EC%84%B1%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tab=",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://mobile.hidoc.co.kr/find/result/view/H0000166824",
+       "제목": "서울성모정형외과의원, 02-6010-7577, 서울특별시 동작구 사당로 234 3층(사당동, 호림빌딩) | 의사·병원찾기",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://mobile.hidoc.co.kr/find/result/view/H0000166824",
-       "제목": "서울성모정형외과의원, 02-6010-7577, 서울특별시 동작구 사당로 234 3층(사당동, 호림빌딩) | 의사·병원찾기",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%A8%EC%84%B1%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tab=",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -210178,15 +210178,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -210211,15 +210211,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -210234,15 +210234,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -210490,15 +210490,15 @@
      },
      "페이지": [
       {
-       "url": "https://doctornow.co.kr/hospitals/CD031C",
-       "제목": "서울성모정형외과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
+       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
+       "제목": "남성역 재활의학과 | 2개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/subway/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
-       "제목": "남성역 재활의학과 | 2개 병원 비교 -  나만의닥터",
+       "url": "https://doctornow.co.kr/hospitals/CD031C",
+       "제목": "서울성모정형외과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -210781,15 +210781,15 @@
      },
      "페이지": [
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
+       "url": "https://doctornow.co.kr/hospitals/2A6689",
+       "제목": "한마음마취통증의학과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://doctornow.co.kr/hospitals/2A6689",
-       "제목": "한마음마취통증의학과의원 서울 동작구 위치 · 후기 · 예약 - 닥터나우",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/pain-medicine?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 마취통증의학과 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -210844,10 +210844,10 @@
        "n": 1
       },
       {
-       "url": "https://kakao-health.com/bbs/page.php?hid=B06&utm_source=chatgpt.com",
-       "제목": "성모탑정형외과 (사당)",
-       "매체": "자사홈페이지",
-       "종류": "회사 사이트",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -210983,6 +210983,13 @@
      },
      "페이지": [
       {
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%A8%EC%84%B1%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tab=",
        "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
@@ -210992,13 +210999,6 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%A8%EC%84%B1%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
        "제목": "남성역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%A8%EC%84%B1%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "남성역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -211420,6 +211420,13 @@
        "n": 1
       },
       {
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 야간 진료 병원 - 정형외과 (2026)",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://www.modoodoc.com/hospital/7882/%EC%84%9C%EC%9A%B8%EC%84%B1%EB%AA%A8%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%82%AC%EB%8B%B9%EB%8F%99?utm_source=chatgpt.com",
        "제목": "서울성모정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
@@ -211429,13 +211436,6 @@
       {
        "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
        "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 야간 진료 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -211482,15 +211482,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
-       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "남성역 야간 진료 병원 - 정형외과 (2026)",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "남성역 야간 진료 병원 - 정형외과 (2026)",
+       "url": "https://my-doctor.io/dept-hub/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%A8%EC%84%B1%EC%97%AD",
+       "제목": "남성역 정형외과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -213515,15 +213515,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -213552,13 +213552,6 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://my-doctor.io/hospital/deptHub/list/region/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%84%9C%EC%9A%B8-%EC%84%9C%EC%B4%88%EA%B5%AC-%EB%B0%A9%EB%B0%B0%EB%8F%99?utm_source=chatgpt.com",
        "제목": "방배동 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
@@ -213568,6 +213561,13 @@
       {
        "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
        "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -213612,15 +213612,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -213635,15 +213635,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "내방역 전체 병원 비교 | 신경외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EB%82%B4%EB%B0%A9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "내방역 신경외과 | 3개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215157,15 +215157,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99/?tg=%EC%A3%BC%EC%82%AC%EC%B9%98%EB%A3%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
-       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxMzUxIzIxIyQxIyQ5IyQ5MiQyNjEwMDIjNTEjJDEjJDIjJDgz",
+       "제목": "[서울특별시 서초구]고려더튼튼정형외과재활의학과의원, 02-532-7588, 025327588, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxMzUxIzIxIyQxIyQ5IyQ5MiQyNjEwMDIjNTEjJDEjJDIjJDgz",
-       "제목": "[서울특별시 서초구]고려더튼튼정형외과재활의학과의원, 02-532-7588, 025327588, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
+       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99/?tg=%EC%A3%BC%EC%82%AC%EC%B9%98%EB%A3%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
+       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215275,13 +215275,6 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99/?tg=%EC%A3%BC%EC%82%AC%EC%B9%98%EB%A3%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
-       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxMzUxIzIxIyQxIyQ5IyQ5MiQyNjEwMDIjNTEjJDEjJDIjJDgz",
        "제목": "[서울특별시 서초구]고려더튼튼정형외과재활의학과의원, 02-532-7588, 025327588, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
        "매체": "플랫폼",
@@ -215289,8 +215282,8 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospital/10659/%EA%B3%A0%EB%A0%A4%EB%8D%94%ED%8A%BC%ED%8A%BC%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99/?tg=%EC%A3%BC%EC%82%AC%EC%B9%98%EB%A3%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29",
+       "제목": "고려더튼튼정형외과재활의학과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215298,6 +215291,13 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215562,13 +215562,6 @@
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/h/seochobangbaemaditeunteunuiwon-seocho-26031?utm_source=chatgpt.com",
-       "제목": "서초방배마디튼튼의원 · 서울 서초구 방배동 의원 | 메디스펙",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://www.modoodoc.com/hospital/79901/%EC%84%9C%EC%B4%88%EB%B0%A9%EB%B0%B0%EB%A7%88%EB%94%94%ED%8A%BC%ED%8A%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99?utm_source=chatgpt.com",
        "제목": "서초방배마디튼튼의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
@@ -215578,6 +215571,13 @@
       {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EB%B0%A9%EB%B0%B0%EB%8F%99&utm_source=chatgpt.com",
        "제목": "서울 서초구 방배동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://medi-spec.com/h/seochobangbaemaditeunteunuiwon-seocho-26031?utm_source=chatgpt.com",
+       "제목": "서초방배마디튼튼의원 · 서울 서초구 방배동 의원 | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215593,15 +215593,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215624,15 +215624,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215647,15 +215647,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "내방역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -215721,14 +215721,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -215745,14 +215745,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -215769,14 +215769,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -215816,14 +215816,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -215839,14 +215839,14 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
        "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
@@ -216248,15 +216248,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -216278,15 +216278,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&previous_region_type=%EC%97%AD&previous_search_query=%EB%82%B4%EB%B0%A9%EC%97%AD+%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -216857,17 +216857,17 @@
      },
      "페이지": [
       {
-       "url": "https://clrsblog.co.kr/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%B6%94%EC%B2%9C/",
-       "제목": "서울 동작구 정형외과 잘하는 곳 추천 BEST 5 | 주말 진료, 도수치료, 물리치료 - CLRS",
-       "매체": "일반사이트",
-       "종류": "기타",
-       "n": 1
-      },
-      {
        "url": "https://bbmt365.com/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/",
        "제목": "서울 동작구 정형외과 잘하는 곳 TOP 5 추천｜일요일 진료, 도수치료, 물리치료｜척추, 디스크, 협착증, 목, 허리,어깨, 발가락, 무릎, 관절염, 후기 총정리 - 정보창고",
        "매체": "블로그",
        "종류": "블로그",
+       "n": 1
+      },
+      {
+       "url": "https://clrsblog.co.kr/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%B6%94%EC%B2%9C/",
+       "제목": "서울 동작구 정형외과 잘하는 곳 추천 BEST 5 | 주말 진료, 도수치료, 물리치료 - CLRS",
+       "매체": "일반사이트",
+       "종류": "기타",
        "n": 1
       }
      ]
@@ -216921,15 +216921,15 @@
        "n": 3
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&new_dong=%EC%82%AC%EB%8B%B91%EB%8F%99",
+       "제목": "서울 동작구 사당1동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&new_dong=%EC%82%AC%EB%8B%B91%EB%8F%99",
-       "제목": "서울 동작구 사당1동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -216992,15 +216992,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
-       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&new_dong=%EC%82%AC%EB%8B%B91%EB%8F%99",
+       "제목": "서울 동작구 사당1동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&new_dong=%EC%82%AC%EB%8B%B91%EB%8F%99",
-       "제목": "서울 동작구 사당1동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EB%8F%99%EC%9E%91%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&old_dong=%EC%82%AC%EB%8B%B9%EB%8F%99",
+       "제목": "서울 동작구 사당동 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -217585,15 +217585,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?c_lat=37.49788537524865&c_lon=127.0276126686373&city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&sort=many_visited&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -218235,15 +218235,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -218281,15 +218281,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -218430,15 +218430,15 @@
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&sub_tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
-       "제목": "사당역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&sub_tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&tc=%EC%B2%B4%EC%99%B8%EC%B6%A9%EA%B2%A9%ED%8C%8C%28%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%29&utm_source=chatgpt.com",
+       "제목": "사당역 체외충격파(정형외과) 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -218580,17 +218580,17 @@
        "n": 2
       },
       {
-       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
-       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://os-sd.net/",
        "제목": "사당정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
+       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -218900,15 +218900,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -218923,15 +218923,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -219302,17 +219302,17 @@
        "n": 2
       },
       {
-       "url": "https://haroonews.tistory.com/entry/%EC%9D%B4%EC%88%98%EC%97%AD%EC%B4%9D%EC%8B%A0%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%ED%9B%84%EA%B8%B0-%EC%A2%8B%EA%B3%A0-%EC%9E%98%ED%95%98%EB%8A%94-%EC%A0%84%EB%AC%B8%EC%9D%98-%EB%B3%91%EC%9B%90-LIST-3%EA%B3%B3-%EC%B6%94%EC%B2%9C?category=1252700",
-       "제목": "이수역(총신대입구역) 정형외과 후기 좋고 잘하는 전문의 병원 LIST 3곳 추천",
-       "매체": "언론",
-       "종류": "경제언론",
-       "n": 1
-      },
-      {
        "url": "https://sindang.fine-mc.com/board/newsView.php?bID=3&idx=4142&pno=29&schField=&schWord=",
        "제목": "[방배이수점 김민수 원장] 겨울철 거북목, 일자목, 경추디스크 환자 증가… 초기 비수술적 통증치료 중요",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://haroonews.tistory.com/entry/%EC%9D%B4%EC%88%98%EC%97%AD%EC%B4%9D%EC%8B%A0%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%ED%9B%84%EA%B8%B0-%EC%A2%8B%EA%B3%A0-%EC%9E%98%ED%95%98%EB%8A%94-%EC%A0%84%EB%AC%B8%EC%9D%98-%EB%B3%91%EC%9B%90-LIST-3%EA%B3%B3-%EC%B6%94%EC%B2%9C?category=1252700",
+       "제목": "이수역(총신대입구역) 정형외과 후기 좋고 잘하는 전문의 병원 LIST 3곳 추천",
+       "매체": "언론",
+       "종류": "경제언론",
        "n": 1
       }
      ]
@@ -219901,15 +219901,15 @@
      },
      "페이지": [
       {
-       "url": "https://bangbaeisu.fine-mc.com/",
-       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
+       "url": "https://mia.fine-mc.com/board/newsView.php?bID=3&idx=4384&pno=16&schField=&schWord=&utm_source=chatgpt.com",
+       "제목": "[방배이수점 김세희 원장] 관절건강 지키고 싶다면 ‘안전한 무릎치료법’ 확인하세요",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://mia.fine-mc.com/board/newsView.php?bID=3&idx=4384&pno=16&schField=&schWord=&utm_source=chatgpt.com",
-       "제목": "[방배이수점 김세희 원장] 관절건강 지키고 싶다면 ‘안전한 무릎치료법’ 확인하세요",
+       "url": "https://bangbaeisu.fine-mc.com/",
+       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -220216,15 +220216,15 @@
        "n": 1
       },
       {
-       "url": "https://bangbaeisu.fine-mc.com/about/map.php",
-       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
+       "url": "https://sindang.fine-mc.com/board/newsView.php?bID=3&idx=4142&pno=29&schField=&schWord=",
+       "제목": "[방배이수점 김민수 원장] 겨울철 거북목, 일자목, 경추디스크 환자 증가… 초기 비수술적 통증치료 중요",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://sindang.fine-mc.com/board/newsView.php?bID=3&idx=4142&pno=29&schField=&schWord=",
-       "제목": "[방배이수점 김민수 원장] 겨울철 거북목, 일자목, 경추디스크 환자 증가… 초기 비수술적 통증치료 중요",
+       "url": "https://bangbaeisu.fine-mc.com/about/map.php",
+       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -221009,14 +221009,14 @@
      },
      "페이지": [
       {
-       "url": "https://bangbaeisu.fine-mc.com/",
+       "url": "https://bangbaeisu.fine-mc.com/index.php?utm_source=chatgpt.com",
        "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://bangbaeisu.fine-mc.com/index.php?utm_source=chatgpt.com",
+       "url": "https://bangbaeisu.fine-mc.com/",
        "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
@@ -221030,8 +221030,8 @@
        "n": 1
       },
       {
-       "url": "https://bangbaeisu.fine-mc.com/clinicInfoFn/main/block.php",
-       "제목": "이수역 신경차단술, 이수 허리통증, 방배동 신경외과, 목통증, 허리통증, 허리디스크, 목디스크, 어깨통증, 신경치료, 허리주사, 주사치료, 서초구 통증 치료 잘하는 곳, 이수역정형외과, 이수역통증클리닉, 이수역통증의학과, 이수역신경외과,  화인마취통증의학과 방배이수점",
+       "url": "https://bangbaeisu.fine-mc.com/about/doctor.php?utm_source=chatgpt.com",
+       "제목": "방배동통증의학과, 목디스크 통증의학과, 허리, 어깨통증 통증의학과, 허리디스크, 이수역 통증의학과 잘하는곳",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -222054,17 +222054,17 @@
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
-       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://www.sungmotop.com/",
        "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong/neurosurgery?utm_source=chatgpt.com",
+       "제목": "동작구 사당동 신경외과 (2026) | 메디스펙",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -223283,15 +223283,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -223307,15 +223307,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -223330,15 +223330,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
-       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
+       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&utm_source=chatgpt.com",
-       "제목": "내방역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EC%84%9C%EC%B4%88%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EB%82%B4%EB%B0%A9%EC%97%AD&tc=%EB%AC%BC%EB%A6%AC%EC%B9%98%EB%A3%8C&utm_source=chatgpt.com",
+       "제목": "내방역 물리치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224296,15 +224296,15 @@
      },
      "페이지": [
       {
-       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
-       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
+       "url": "https://place.udanax.org/p/1013860/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90",
+       "제목": "[서울특별시 동작구] 사당정형외과의원 | 정형외과 | 업체창고",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://place.udanax.org/p/1013860/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90",
-       "제목": "[서울특별시 동작구] 사당정형외과의원 | 정형외과 | 업체창고",
+       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
+       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224451,17 +224451,17 @@
      },
      "페이지": [
       {
-       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
-       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
        "url": "https://sungmotop.com/164",
        "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
+       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
        "n": 1
       }
      ]
@@ -224475,6 +224475,13 @@
      },
      "페이지": [
       {
+       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
+       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "매체": "플랫폼",
+       "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
        "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
        "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
        "매체": "플랫폼",
@@ -224484,13 +224491,6 @@
       {
        "url": "https://home.cashdoc.me/medical/hospital/A1121723",
        "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
-       "매체": "플랫폼",
-       "종류": "업체목록페이지",
-       "n": 1
-      },
-      {
-       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
-       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224757,15 +224757,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224780,15 +224780,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224941,15 +224941,15 @@
        "n": 2
       },
       {
-       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
-       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
+       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
+       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
-       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://home.cashdoc.me/medical/hospital/A1121723",
+       "제목": "사당정형외과의원 | 동작구 정형외과 후기 80개 평점 4.9 | 진료시간·예약",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -224979,15 +224979,15 @@
      },
      "페이지": [
       {
-       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 야간 진료 병원 비교 | 정형외과 (2026) - 나만의닥터",
+       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
-       "제목": "사당역 재활의학과 | 5개 병원 비교 -  나만의닥터",
+       "url": "https://my-doctor.io/hospital/deptHub/list/subway/%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC-%EC%95%BC%EA%B0%84%EC%A7%84%EB%A3%8C-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%82%AC%EB%8B%B9%EC%97%AD?utm_source=chatgpt.com",
+       "제목": "사당역 야간 진료 병원 비교 | 정형외과 (2026) - 나만의닥터",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -225068,17 +225068,17 @@
        "n": 1
       },
       {
-       "url": "https://bbmt365.com/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/",
-       "제목": "사당역 정형외과 잘하는 곳 TOP 5 추천｜일요일 진료, 도수치료, 물리치료｜척추, 디스크, 협착증, 목, 허리, 어깨, 발가락, 무릎, 관절염, 후기 총정리 - 정보창고",
-       "매체": "블로그",
-       "종류": "블로그",
-       "n": 1
-      },
-      {
        "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
        "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://bbmt365.com/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/",
+       "제목": "사당역 정형외과 잘하는 곳 TOP 5 추천｜일요일 진료, 도수치료, 물리치료｜척추, 디스크, 협착증, 목, 허리, 어깨, 발가락, 무릎, 관절염, 후기 총정리 - 정보창고",
+       "매체": "블로그",
+       "종류": "블로그",
        "n": 1
       }
      ]
@@ -225114,17 +225114,17 @@
      },
      "페이지": [
       {
-       "url": "https://bbmt365.com/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/",
-       "제목": "사당역 정형외과 잘하는 곳 TOP 5 추천｜일요일 진료, 도수치료, 물리치료｜척추, 디스크, 협착증, 목, 허리, 어깨, 발가락, 무릎, 관절염, 후기 총정리 - 정보창고",
-       "매체": "블로그",
-       "종류": "블로그",
-       "n": 1
-      },
-      {
        "url": "https://www.modoodoc.com/hospital/78433/%EC%82%AC%EB%8B%B9%EC%8B%A0%EA%B2%BD%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%B0%A9%EB%B0%B0%EB%8F%99",
        "제목": "사당신경외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
+       "n": 1
+      },
+      {
+       "url": "https://bbmt365.com/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC/",
+       "제목": "사당역 정형외과 잘하는 곳 TOP 5 추천｜일요일 진료, 도수치료, 물리치료｜척추, 디스크, 협착증, 목, 허리, 어깨, 발가락, 무릎, 관절염, 후기 총정리 - 정보창고",
+       "매체": "블로그",
+       "종류": "블로그",
        "n": 1
       }
      ]
@@ -225404,15 +225404,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospital/72870/%EC%82%AC%EB%8B%B9%EB%98%91%EB%B0%94%EB%A5%B8%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%82%A8%ED%98%84%EB%8F%99/?tg=%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85",
-       "제목": "사당똑바른정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospital/72870/%EC%82%AC%EB%8B%B9%EB%98%91%EB%B0%94%EB%A5%B8%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8-%EB%82%A8%ED%98%84%EB%8F%99/?tg=%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85",
+       "제목": "사당똑바른정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -225500,15 +225500,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -225523,15 +225523,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
-       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
+       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD&tc=%EB%8F%84%EC%88%98%EC%B9%98%EB%A3%8C",
-       "제목": "사당역 도수치료 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
+       "url": "https://www.modoodoc.com/hospitals/category-search?city=%EC%84%9C%EC%9A%B8&district=%EA%B4%80%EC%95%85%EA%B5%AC&grouped_city=%EC%88%98%EB%8F%84%EA%B6%8C&line=04%ED%98%B8%EC%84%A0&major=%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC&station=%EC%82%AC%EB%8B%B9%EC%97%AD",
+       "제목": "사당역 정형외과 TOP10 후기/가격 총정리 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 2
@@ -225603,15 +225603,15 @@
        "n": 2
       },
       {
-       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
-       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
+       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
+       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://www.114.co.kr/hospital/detail/JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ4MiQ0NjEwMDIjNTEjJDEjJDYjJDgz",
-       "제목": "[서울특별시 동작구]사당정형외과의원, 02-6959-8975, 0269598975, '정형외과', 주변 '정형외과' 찾기, 근처 '정형외과' | No.1 전화번호검색 - 114On",
+       "url": "https://www.modoodoc.com/hospital/66745/%EC%82%AC%EB%8B%B9%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%EC%9D%98%EC%9B%90-%EC%84%9C%EC%9A%B8%EC%8B%9C-%EB%8F%99%EC%9E%91%EA%B5%AC",
+       "제목": "사당정형외과의원 후기/가격/비용 (2026) | 모두닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -225759,15 +225759,15 @@
      },
      "페이지": [
       {
-       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
-       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
+       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong",
+       "제목": "동작구 사당동 병의원 200곳 (2026) | 메디스펙",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
       },
       {
-       "url": "https://medi-spec.com/area/seoul/dongjak-gu/sadang-dong",
-       "제목": "동작구 사당동 병의원 200곳 (2026) | 메디스펙",
+       "url": "https://cashdoc.me/hospital/list/%EC%82%AC%EB%8B%B9%EC%97%AD-%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC",
+       "제목": "사당 정형외과 병원 찾기 — 후기·평점·이벤트 비교 | 캐시닥",
        "매체": "플랫폼",
        "종류": "업체목록페이지",
        "n": 1
@@ -226424,17 +226424,17 @@
      },
      "페이지": [
       {
-       "url": "https://bangbaeisu.fine-mc.com/",
-       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
-       "매체": "자사홈페이지",
-       "종류": "회사 사이트",
-       "n": 1
-      },
-      {
        "url": "https://bkhyunsoo3998.tistory.com/518",
        "제목": "이수역 근처 정형외과 통증 척추 관절 스포츠손상 골다공증 사당1동 사당2동 사당3동 사당4동 정형외과 :: 오키도키",
        "매체": "블로그",
        "종류": "블로그",
+       "n": 1
+      },
+      {
+       "url": "https://bangbaeisu.fine-mc.com/",
+       "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
+       "매체": "자사홈페이지",
+       "종류": "회사 사이트",
        "n": 1
       }
      ]
@@ -227368,7 +227368,7 @@
     "남성역 정형외과 몇 군데 비교해줘",
     "남성역 정형외과 후기 좋은 곳 알려줘"
    ],
-   "각주": 29,
+   "각주": 30,
    "문항수": 9,
    "종류": "고정 페이지",
    "소스": 21,
@@ -227662,7 +227662,7 @@
     "사당역 근처 예약 없이 갈 수 있는 정형외과 있어?",
     "이수역 정형외과 추천해줘"
    ],
-   "각주": 22,
+   "각주": 21,
    "문항수": 6,
    "종류": "고정 페이지",
    "소스": 18,
@@ -227762,6 +227762,29 @@
    "매체종류": "업체목록페이지",
    "과업": "등록",
    "소속": "입점",
+   "우리것": false
+  },
+  {
+   "url": "https://sungmotop.com/index",
+   "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
+   "매체": "자사홈페이지",
+   "병원": "성모탑정형외과",
+   "문항": [
+    "남성역 근처 도수치료 잘하는 곳 추천해줘",
+    "남성역 근처 원데이수술 하는 정형외과 있어?",
+    "남성역 정형외과 후기 좋은 곳 알려줘",
+    "사당역 근처 손목터널증후군 보는 병원 알려줘",
+    "사당역 근처에 손목 아플 때 가는 병원 추천해줘",
+    "이수역 정형외과 중에 토요일에 하는 곳 있어?"
+   ],
+   "각주": 6,
+   "문항수": 6,
+   "종류": "고정 페이지",
+   "소스": 29,
+   "인용": 6,
+   "매체종류": "회사 사이트",
+   "과업": "고침",
+   "소속": "자기",
    "우리것": false
   },
   {
@@ -227940,28 +227963,6 @@
    "매체종류": "업체목록페이지",
    "과업": "등록",
    "소속": "입점",
-   "우리것": false
-  },
-  {
-   "url": "https://sungmotop.com/index",
-   "제목": "사당정형외과, 이수역정형외과, 남성역정형외과, 상도동정형외과 | 사당동 성모탑 정형외과",
-   "매체": "자사홈페이지",
-   "병원": "성모탑정형외과",
-   "문항": [
-    "남성역 근처 도수치료 잘하는 곳 추천해줘",
-    "남성역 근처 원데이수술 하는 정형외과 있어?",
-    "남성역 정형외과 후기 좋은 곳 알려줘",
-    "사당역 근처에 손목 아플 때 가는 병원 추천해줘",
-    "이수역 정형외과 중에 토요일에 하는 곳 있어?"
-   ],
-   "각주": 5,
-   "문항수": 5,
-   "종류": "고정 페이지",
-   "소스": 29,
-   "인용": 6,
-   "매체종류": "회사 사이트",
-   "과업": "고침",
-   "소속": "자기",
    "우리것": false
   },
   {
@@ -228563,26 +228564,6 @@
    "우리것": false
   },
   {
-   "url": "https://kakao-health.com/bbs/page.php?hid=B06&utm_source=chatgpt.com",
-   "제목": "성모탑정형외과 (사당)",
-   "매체": "자사홈페이지",
-   "병원": "성모탑정형외과",
-   "문항": [
-    "남성역 근처 체외충격파 받을 수 있는 병원 알려줘",
-    "남성역 근처 테니스엘보 치료하는 병원 알려줘",
-    "사당역 근처 테니스엘보 치료하는 병원 알려줘"
-   ],
-   "각주": 3,
-   "문항수": 3,
-   "종류": "글·게시판",
-   "소스": 3,
-   "인용": 3,
-   "매체종류": "회사 사이트",
-   "과업": "고침",
-   "소속": "자기",
-   "우리것": false
-  },
-  {
    "url": "https://bangbaeisu.fine-mc.com/clinicInfoFn/main/accident.php",
    "제목": "화인마취통증의학과의원 방배이수점 이수역 정형외과, 총신대입구역, 비수술통증치료, 도수치료",
    "매체": "자사홈페이지",
@@ -229116,6 +229097,25 @@
    "매체종류": "업체목록페이지",
    "과업": "등록",
    "소속": "입점",
+   "우리것": false
+  },
+  {
+   "url": "https://kakao-health.com/bbs/page.php?hid=B06&utm_source=chatgpt.com",
+   "제목": "성모탑정형외과 (사당)",
+   "매체": "자사홈페이지",
+   "병원": "성모탑정형외과",
+   "문항": [
+    "남성역 근처 테니스엘보 치료하는 병원 알려줘",
+    "사당역 근처 테니스엘보 치료하는 병원 알려줘"
+   ],
+   "각주": 2,
+   "문항수": 2,
+   "종류": "글·게시판",
+   "소스": 3,
+   "인용": 3,
+   "매체종류": "회사 사이트",
+   "과업": "고침",
+   "소속": "자기",
    "우리것": false
   },
   {
@@ -231910,8 +231910,8 @@
    "우리것": false
   },
   {
-   "url": "https://bangbaeisu.fine-mc.com/clinicInfoFn/main/block.php",
-   "제목": "이수역 신경차단술, 이수 허리통증, 방배동 신경외과, 목통증, 허리통증, 허리디스크, 목디스크, 어깨통증, 신경치료, 허리주사, 주사치료, 서초구 통증 치료 잘하는 곳, 이수역정형외과, 이수역통증클리닉, 이수역통증의학과, 이수역신경외과,  화인마취통증의학과 방배이수점",
+   "url": "https://bangbaeisu.fine-mc.com/about/doctor.php?utm_source=chatgpt.com",
+   "제목": "방배동통증의학과, 목디스크 통증의학과, 허리, 어깨통증 통증의학과, 허리디스크, 이수역 통증의학과 잘하는곳",
    "매체": "자사홈페이지",
    "병원": "화인마취통증의학과",
    "문항": [
@@ -231920,7 +231920,7 @@
    "각주": 1,
    "문항수": 1,
    "종류": "고정 페이지",
-   "소스": 2,
+   "소스": 1,
    "인용": 1,
    "매체종류": "회사 사이트",
    "과업": "고침",
