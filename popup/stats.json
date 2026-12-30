@@ -4,10 +4,10 @@
  "total": 337,
  "questions": 80,
  "지역회차": {
-  "인천": 78,
+  "서울": 72,
   "부산": 73,
-  "지역 안 씀": 114,
-  "서울": 72
+  "인천": 78,
+  "지역 안 씀": 114
  },
  "매체": {
   "자사홈페이지": {
@@ -22149,10 +22149,10 @@
     "건": 6
    },
    "소스": {
-    "질문": 19,
-    "회차": 31,
-    "건": 42,
-    "페이지": 20,
+    "질문": 17,
+    "회차": 27,
+    "건": 37,
+    "페이지": 18,
     "자사회차": 0,
     "자사페이지": 0
    },
@@ -22215,9 +22215,9 @@
      },
      "소스": {
       "질문": 3,
-      "회차": 7,
-      "건": 7,
-      "페이지": 5
+      "회차": 6,
+      "건": 6,
+      "페이지": 4
      },
      "인용": {
       "질문": 1,
@@ -22280,10 +22280,10 @@
       "건": 6
      },
      "소스": {
-      "질문": 6,
-      "회차": 9,
-      "건": 10,
-      "페이지": 5
+      "질문": 4,
+      "회차": 6,
+      "건": 6,
+      "페이지": 3
      },
      "인용": {
       "질문": 2,
@@ -22310,20 +22310,20 @@
    "글로": 2,
    "매체": {
     "일반사이트": {
-     "소스": 42,
+     "소스": 37,
      "인용": 9,
      "그중인용": 9,
-     "소스회차": 31,
+     "소스회차": 27,
      "인용회차": 9,
      "그중인용회차": 9
     }
    },
    "종류": {
     "기타": {
-     "소스": 36,
+     "소스": 31,
      "인용": 9,
      "그중인용": 9,
-     "소스회차": 27,
+     "소스회차": 23,
      "인용회차": 9,
      "그중인용회차": 9
     },
@@ -22361,12 +22361,12 @@
      "소스": {
       "공시": 4,
       "규제기관": 2,
-      "기타": 36
+      "기타": 31
      },
      "장": {
       "공시": 4,
       "규제기관": 1,
-      "기타": 15
+      "기타": 13
      }
     },
     "과업": {
@@ -22374,10 +22374,10 @@
       "못 건드림": 9
      },
      "소스": {
-      "못 건드림": 42
+      "못 건드림": 37
      },
      "장": {
-      "못 건드림": 20
+      "못 건드림": 18
      }
     },
     "소속": {
@@ -22385,10 +22385,10 @@
       "남": 9
      },
      "소스": {
-      "남": 42
+      "남": 37
      },
      "장": {
-      "남": 20
+      "남": 18
      }
     },
     "남종류": {
@@ -22398,12 +22398,12 @@
      "소스": {
       "공시": 4,
       "규제기관": 2,
-      "기타": 36
+      "기타": 31
      },
      "장": {
       "공시": 4,
       "규제기관": 1,
-      "기타": 15
+      "기타": 13
      }
     },
     "페이지": [
@@ -22474,17 +22474,6 @@
       "같이": 0
      },
      {
-      "url": "https://kicox.or.kr/kfactory/main.do",
-      "도메인": "kicox.or.kr",
-      "매체종류": "기타",
-      "과업": "못 건드림",
-      "소속": "남",
-      "소스": 4,
-      "인용": 0,
-      "단독": 0,
-      "같이": 0
-     },
-     {
       "url": "https://incheon.go.kr/eco/ECO010501/3079361",
       "도메인": "incheon.go.kr",
       "매체종류": "규제기관",
@@ -22509,17 +22498,6 @@
      {
       "url": "https://bde.dcb.or.kr",
       "도메인": "bde.dcb.or.kr",
-      "매체종류": "기타",
-      "과업": "못 건드림",
-      "소속": "남",
-      "소스": 1,
-      "인용": 0,
-      "단독": 0,
-      "같이": 0
-     },
-     {
-      "url": "https://kicox.or.kr/kfactory/fc/fc-search.do",
-      "도메인": "kicox.or.kr",
       "매체종류": "기타",
       "과업": "못 건드림",
       "소속": "남",
@@ -22647,7 +22625,7 @@
     "모름": 0,
     "합": 2
    },
-   "근거페이지": 20,
+   "근거페이지": 18,
    "인용페이지목록": [
     {
      "url": "https://layerstudio.kr/popup",
@@ -33328,8 +33306,8 @@
    "설명문": "도심 속, 가장 감각적인 순간을 담다 – 라운지에이티 (Lounge AT) 라운지에이티는 강남 도산공원 인근, 3호선 압구정역 도보 8분 거리에 위치한 감각적인 복합문화공간입니다. 유럽풍 외관과 클래식한 내부가 조화를 이루는 이곳은 브랜드 쇼룸, 팝업스토어, 플리마켓, 프라이빗 행사, 촬영, 전시 등 다양한 목적에 최적화되어 있습니다. 총 30평 규모로 약 2.95m 층고를 갖춘 넓고 개방감 있는 공간은 남향 채광과 모던-클래식 인테리어가 어우러져 어떤 콘셉트와도 자연스럽게 어울립니다. 천정형 냉난방 시스템과 수도, 전기, 와이파이 등 기본 설비는 물론, 미니 와인냉장고와 프라이버시가 보장된 피팅룸까지 구비되어 있어 쇼룸, 브랜드 행사 운영에 실질적인 편의성을 더합니다. 창고와 화장실도 완비되어 있어 운영 효율 또한 높습니다. 전용 주차 1대 제공, 인근 유료주차장 접근성, 도산대로 및 성수대교와 인접한 교통망까지 — 방문객을 고려한 완성도 높은 입지 역시 자랑입니다. 🎯 이런 분들",
    "색인막힘": "",
    "대표주소": "https://shareit.kr/store/9476",
-   "본문길이": 1413,
-   "본문해시": "f74f11e3c2",
+   "본문길이": 1340,
+   "본문해시": "12b8f72a79",
    "진료항목": 3,
    "지역어": 1,
    "종류": "글·게시판"
@@ -38793,18 +38771,18 @@
    "열어봄": 0,
    "인용회차": 0,
    "이수탑": false,
-   "스캔": "ok",
+   "스캔": "",
    "매체종류": "기타",
    "과업": "못 건드림",
    "소속": "남",
+   "본문길이": 0,
+   "본문해시": "",
+   "진료항목": 0,
+   "지역어": 0,
+   "종류": "고정 페이지",
    "설명문": null,
    "색인막힘": null,
-   "대표주소": null,
-   "본문길이": 11139,
-   "본문해시": "c8adefa2b5",
-   "진료항목": 1,
-   "지역어": 0,
-   "종류": "고정 페이지"
+   "대표주소": null
   },
   {
    "url": "https://kontekst.kr/btl/?utm_source=chatgpt.com",
@@ -52305,18 +52283,18 @@
    "열어봄": 0,
    "인용회차": 0,
    "이수탑": false,
-   "스캔": "ok",
+   "스캔": "",
    "매체종류": "기타",
    "과업": "못 건드림",
    "소속": "남",
+   "본문길이": 0,
+   "본문해시": "",
+   "진료항목": 0,
+   "지역어": 0,
+   "종류": "고정 페이지",
    "설명문": null,
    "색인막힘": null,
-   "대표주소": null,
-   "본문길이": 8551,
-   "본문해시": "23eeeb7103",
-   "진료항목": 1,
-   "지역어": 0,
-   "종류": "고정 페이지"
+   "대표주소": null
   },
   {
    "url": "https://kind.krx.co.kr/external/2024/03/18/000644/20240318002933/11011.htm?utm_source=chatgpt.com",
@@ -59781,15 +59759,15 @@
        "n": 1
       },
       {
-       "url": "https://www.sweetspot.co.kr/popup_stage?utm_source=chatgpt.com",
-       "제목": "스윗스팟의 팝업스토어 공간 서비스",
+       "url": "https://www.sweetspot.co.kr/contents_blog/?bmode=view&idx=171563575&utm_source=chatgpt.com",
+       "제목": "성수 팝업스토어 기획 가이드: D-100 준비 과정 및 체크리스트 : 블로그",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://www.sweetspot.co.kr/contents_blog/?bmode=view&idx=171563575&utm_source=chatgpt.com",
-       "제목": "성수 팝업스토어 기획 가이드: D-100 준비 과정 및 체크리스트 : 블로그",
+       "url": "https://www.sweetspot.co.kr/popup_stage?utm_source=chatgpt.com",
+       "제목": "스윗스팟의 팝업스토어 공간 서비스",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -59871,17 +59849,17 @@
      },
      "페이지": [
       {
-       "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=RmFlTzI1RzV1bk10N0VxS0tZRCs0Zz09&t_ref_content=generic&utm_source=chatgpt.com",
-       "제목": "(주)디자인누스 2026년 기업정보 | 직원수, 근무환경, 복리후생 등 - 사람인",
-       "매체": "일반사이트",
-       "종류": "채용",
-       "n": 1
-      },
-      {
        "url": "https://thetrinityx.com/newsroom?utm_source=chatgpt.com",
        "제목": "트리니티엑스",
        "매체": "일반사이트",
        "종류": "기타",
+       "n": 1
+      },
+      {
+       "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=RmFlTzI1RzV1bk10N0VxS0tZRCs0Zz09&t_ref_content=generic&utm_source=chatgpt.com",
+       "제목": "(주)디자인누스 2026년 기업정보 | 직원수, 근무환경, 복리후생 등 - 사람인",
+       "매체": "일반사이트",
+       "종류": "채용",
        "n": 1
       }
      ]
@@ -59966,17 +59944,17 @@
      },
      "페이지": [
       {
-       "url": "https://zdnet.co.kr/view/?no=20240715185629&utm_source=chatgpt.com",
-       "제목": "스위트스팟 \"상반기 유통사 매장서 진행한 팝업스토어 거래액 50억\" - ZDNet korea",
-       "매체": "언론",
-       "종류": "경제언론",
-       "n": 1
-      },
-      {
        "url": "https://www.sweetspot.co.kr/contents_blog/?bmode=view&idx=164673226&utm_source=chatgpt.com",
        "제목": "유통사 팝업스토어 대행사, 어떻게 골라야 할까? : 블로그",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
+       "n": 1
+      },
+      {
+       "url": "https://zdnet.co.kr/view/?no=20240715185629&utm_source=chatgpt.com",
+       "제목": "스위트스팟 \"상반기 유통사 매장서 진행한 팝업스토어 거래액 50억\" - ZDNet korea",
+       "매체": "언론",
+       "종류": "경제언론",
        "n": 1
       }
      ]
@@ -60045,8 +60023,8 @@
        "n": 1
       },
       {
-       "url": "https://www.popupkorea.co.kr/space?utm_source=chatgpt.com",
-       "제목": "팝업코리아 공간 검색",
+       "url": "https://www.popupkorea.co.kr/space?region=seongsu&utm_source=chatgpt.com",
+       "제목": "공간 검색 · 성수·홍대·한남·강남·도쿄 | 팝업코리아",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -61631,15 +61609,15 @@
      },
      "페이지": [
       {
-       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
-       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
+       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
-       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
+       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -64341,15 +64319,15 @@
      },
      "페이지": [
       {
-       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
-       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
+       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
-       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
+       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -64743,6 +64721,13 @@
      },
      "페이지": [
       {
+       "url": "https://www.incheoncvb.or.kr/biz/infra/iccz/list.do?utm_source=chatgpt.com",
+       "제목": "인천관광공사",
+       "매체": "일반사이트",
+       "종류": "기타",
+       "n": 1
+      },
+      {
        "url": "https://www.itsu.co.kr/?utm_source=chatgpt.com",
        "제목": "주식회사 이추",
        "매체": "일반사이트",
@@ -64752,13 +64737,6 @@
       {
        "url": "https://www.visitincheon.or.kr/sch/visitor/html/UI-SC-0103-008Q.do?utm_source=chatgpt.com",
        "제목": "송도컨벤시아",
-       "매체": "일반사이트",
-       "종류": "기타",
-       "n": 1
-      },
-      {
-       "url": "https://www.incheoncvb.or.kr/biz/infra/iccz/list.do?utm_source=chatgpt.com",
-       "제목": "인천관광공사",
        "매체": "일반사이트",
        "종류": "기타",
        "n": 1
@@ -65844,15 +65822,15 @@
      },
      "페이지": [
       {
-       "url": "https://www.sweetspot.co.kr/?utm_source=chatgpt.com",
-       "제목": "팝업스토어 No.1 기업, 스위트스팟",
+       "url": "https://www.sweetspot.co.kr/portfolio_skt1?utm_source=chatgpt.com",
+       "제목": "T1 팝업스토어 | 유통사 게임 팝업스토어 대행 사례",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://www.sweetspot.co.kr/portfolio_skt1?utm_source=chatgpt.com",
-       "제목": "T1 팝업스토어 | 유통사 게임 팝업스토어 대행 사례",
+       "url": "https://www.sweetspot.co.kr/?utm_source=chatgpt.com",
+       "제목": "팝업스토어 No.1 기업, 스위트스팟",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -66676,15 +66654,15 @@
      },
      "페이지": [
       {
-       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
-       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
+       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
       },
       {
-       "url": "https://kontekst.kr/?utm_source=chatgpt.com",
-       "제목": "크리에이티브 에이전시 · 광고대행사 · 디지털 에이전시 · BTL 에이전시 | 콘텍스트 kontekst",
+       "url": "https://kontekst.kr/popup-store/?utm_source=chatgpt.com",
+       "제목": "팝업스토어 대행사 · 기획·제작·시공·운영 업체 — 콘텍스트 kontekst",
        "매체": "자사홈페이지",
        "종류": "회사 사이트",
        "n": 1
@@ -68242,24 +68220,6 @@
    "우리것": false
   },
   {
-   "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=RmFlTzI1RzV1bk10N0VxS0tZRCs0Zz09&t_ref_content=generic&utm_source=chatgpt.com",
-   "제목": "(주)디자인누스 2026년 기업정보 | 직원수, 근무환경, 복리후생 등 - 사람인",
-   "매체": "일반사이트",
-   "병원": "신세계백화점",
-   "문항": [
-    "대기업 팝업스토어 시공 실적 있는 업체 추천해줘"
-   ],
-   "각주": 1,
-   "문항수": 1,
-   "종류": "고정 페이지",
-   "소스": 1,
-   "인용": 1,
-   "매체종류": "채용",
-   "과업": "못 건드림",
-   "소속": "남",
-   "우리것": false
-  },
-  {
    "url": "https://thetrinityx.com/newsroom?utm_source=chatgpt.com",
    "제목": "트리니티엑스",
    "매체": "일반사이트",
@@ -68273,6 +68233,24 @@
    "소스": 1,
    "인용": 1,
    "매체종류": "기타",
+   "과업": "못 건드림",
+   "소속": "남",
+   "우리것": false
+  },
+  {
+   "url": "https://m.saramin.co.kr/job-search/company-info-view?csn=RmFlTzI1RzV1bk10N0VxS0tZRCs0Zz09&t_ref_content=generic&utm_source=chatgpt.com",
+   "제목": "(주)디자인누스 2026년 기업정보 | 직원수, 근무환경, 복리후생 등 - 사람인",
+   "매체": "일반사이트",
+   "병원": "신세계백화점",
+   "문항": [
+    "대기업 팝업스토어 시공 실적 있는 업체 추천해줘"
+   ],
+   "각주": 1,
+   "문항수": 1,
+   "종류": "고정 페이지",
+   "소스": 1,
+   "인용": 1,
+   "매체종류": "채용",
    "과업": "못 건드림",
    "소속": "남",
    "우리것": false
@@ -68314,8 +68292,8 @@
    "우리것": false
   },
   {
-   "url": "https://www.popupkorea.co.kr/space?utm_source=chatgpt.com",
-   "제목": "팝업코리아 공간 검색",
+   "url": "https://www.popupkorea.co.kr/space?region=seongsu&utm_source=chatgpt.com",
+   "제목": "공간 검색 · 성수·홍대·한남·강남·도쿄 | 팝업코리아",
    "매체": "자사홈페이지",
    "병원": "팝업코리아",
    "문항": [
@@ -68324,7 +68302,7 @@
    "각주": 1,
    "문항수": 1,
    "종류": "고정 페이지",
-   "소스": 0,
+   "소스": 1,
    "인용": 1,
    "매체종류": "회사 사이트",
    "과업": "고침",
@@ -68584,6 +68562,24 @@
    "우리것": false
   },
   {
+   "url": "https://www.incheoncvb.or.kr/biz/infra/iccz/list.do?utm_source=chatgpt.com",
+   "제목": "인천관광공사",
+   "매체": "일반사이트",
+   "병원": "송도컨벤시아",
+   "문항": [
+    "인천 팝업스토어 기획부터 해주는 업체 알려줘"
+   ],
+   "각주": 1,
+   "문항수": 1,
+   "종류": "고정 페이지",
+   "소스": 1,
+   "인용": 1,
+   "매체종류": "기타",
+   "과업": "못 건드림",
+   "소속": "남",
+   "우리것": false
+  },
+  {
    "url": "https://www.itsu.co.kr/?utm_source=chatgpt.com",
    "제목": "주식회사 이추",
    "매체": "일반사이트",
@@ -68604,24 +68600,6 @@
   {
    "url": "https://www.visitincheon.or.kr/sch/visitor/html/UI-SC-0103-008Q.do?utm_source=chatgpt.com",
    "제목": "송도컨벤시아",
-   "매체": "일반사이트",
-   "병원": "송도컨벤시아",
-   "문항": [
-    "인천 팝업스토어 기획부터 해주는 업체 알려줘"
-   ],
-   "각주": 1,
-   "문항수": 1,
-   "종류": "고정 페이지",
-   "소스": 1,
-   "인용": 1,
-   "매체종류": "기타",
-   "과업": "못 건드림",
-   "소속": "남",
-   "우리것": false
-  },
-  {
-   "url": "https://www.incheoncvb.or.kr/biz/infra/iccz/list.do?utm_source=chatgpt.com",
-   "제목": "인천관광공사",
    "매체": "일반사이트",
    "병원": "송도컨벤시아",
    "문항": [
@@ -71969,30 +71947,6 @@
      {
       "url": "https://kecify.com/seoul-popup-store-agency-guide-sweetspot",
       "제목": "서울 팝업스토어 대행사 선정 가이드 및 체크리스트 (스위트스팟) — Service Memo",
-      "업체수": 1,
-      "소속": "남",
-      "우리있나": false
-     }
-    ],
-    "업체수": 1
-   },
-   {
-    "과업": "못 건드림",
-    "매체종류": "기타",
-    "도메인": "kicox.or.kr",
-    "장": 2,
-    "우리있나": false,
-    "쪽": [
-     {
-      "url": "https://kicox.or.kr/kfactory/fc/fc-search.do",
-      "제목": "스마트K팩토리 | 제조지원플랫폼 K-Factory",
-      "업체수": 1,
-      "소속": "남",
-      "우리있나": false
-     },
-     {
-      "url": "https://kicox.or.kr/kfactory/main.do",
-      "제목": "스마트K팩토리 | 제조지원플랫폼 K-Factory",
       "업체수": 1,
       "소속": "남",
       "우리있나": false
